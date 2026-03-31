@@ -116,4 +116,4 @@ Chat Display
 
 ---
 
-*Final Year B.Tech CSE Project | Department of Computer Science | HP College*
+*Final Year BCA Project | Department of Computer Science | HP College*
